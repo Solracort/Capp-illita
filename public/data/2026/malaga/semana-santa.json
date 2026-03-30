@@ -1,0 +1,1291 @@
+{
+  "year": 2026,
+  "city": "Málaga",
+  "days": [
+    {
+      "day": 1,
+      "date": "Domingo, 29 de Marzo",
+      "cofradia": [
+        {
+          "name": "REAL COFRADÍA DE NUESTRO PADRE JESÚS A SU ENTRADA A JERUSALÉN,",
+          "route": "MARÍA SANTÍSIMA DEL AMPARO Y SAN JUAN EVANGELISTA (Pollinica). Iglesia de San Agustín (Centro) Itinerario| Casa Hermandad, Parras, Plazuela Santísimo Cristo de la Sangre, Guerrero, Dos Aceras, Plaza San Pedro Alcántara, Carretería, Tribuna de los Pobres, Pasillo Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustin, Echegaray, Granada, Méndez Núñez, Plaza de Uncibay, Casapalma, Cárcer, Madre de Dios, Montaño, Plaza de Montaño, Guerrero, Gaona, Plazuela Santísimo Cristo de la Sangre, Parras y Casa Hermandad MARÍA SANTÍSIMA DE LÁGRIMAS Y FAVORES (RR.CC. Fusionadas). 15:00h 16:00h 18:00h 18:10h 22:15h Parroquia de San Juan Bautista (Centro) Itinerario| Iglesia de San Juan, San Juan, Calderón de la Barca, Fernán González, Plaza Enrique García Herrera, Moreno Carbonero, Sagasta, Plaza de Félix Sáenz, Nueva, Especerías, Plaza de la Constitución, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de la Marina, Molina Larios, S.I.C.B., Cister, San Agustín, Echegaray, Granada, Plaza del Siglo, Plaza del Carbón, Granada, Santa Lucía, Comedias, Nosquera, Carretería, Puerta Nueva, Fajardo, Cisneros, Fernán González, Plaza Enrique García Herrera, Moreno Carbonero, Sebastián Souvirón, Plaza de Félix Sáenz, San Juan.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "09:50h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "12:00h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "14:00h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "14:10h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "16:15h"
+            }
+          ],
+          "times": [
+            "09:50h",
+            "12:00h",
+            "14:00h",
+            "14:10h",
+            "16:15h"
+          ]
+        },
+        {
+          "name": "ANTIGUA, VENERABLE HERMANDAD Y COFRADÍA DE NAZARENOS DE",
+          "route": "NUESTRO PADRE JESÚS DE LA SOLEDAD, NEGACIONES Y LÁGRIMAS DE SAN PEDRO, MARÍA SANTÍSIMA DEL DULCE NOMBRE Y SAN FRANCISCO DE ASÍS. Parroquia de La Divina Pastora (Barrio de Capuchinos) Itinerario| Parroquia de la Divina Pastora, Plaza de Capuchinos, Carrera de Capuchinos, Dos Aceras, Carretería, Álamos, Puerta de Buenaventura, Plaza del Teatro, Comedias, Santa Lucía, Plaza Jesús de la Pasión, Santa Lucía, Granada, Plaza de la Constitución, Tribuna Principal Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustín, Echegaray, Granada, Méndez Núñez, Plaza de Uncibay, Casapalma, Cárcer, Álamos, Plaza de la Merced, Madre de Dios, Montaño, Plaza de Montaño, Dos Aceras, Carrera de Capuchinos, Plaza de Capuchinos y a su Templo,",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "14:15h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "16:40h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "18:40h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "18:50h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "22:50h"
+            }
+          ],
+          "times": [
+            "14:15h",
+            "16:40h",
+            "18:40h",
+            "18:50h",
+            "22:50h"
+          ]
+        },
+        {
+          "name": "FERVOROSA HERMANDAD Y ANTIGUA COFRADÍA DEL DIVINO NOMBRE DE",
+          "route": "JESÚS NAZARENO DE SALUTACIÓN, MARÍA SANTÍSIMA DEL PATROCINIO REINA DE LOS CIELOS, SAN JUAN EVANGELISTA, SANTA MUJER VERÓNICA Y DE LA SANTA FAZ DE NUESTRO SEÑOR JESUCRISTO. Parroquia de San Felipe (Barrio de Capuchinos, Molinillo) Itinerario| Parroquia de la Santa Cruz y San Felipe Neri, Plazuela Santísimo Cristo de la Sangre, Par ras, Cruz del Molinillo, Ollerías, Huerto de Monjas, Ermitaño, Don Rodrigo, Convento RR.MM Carmelitas, Álvarez, Gigantes, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especerías, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustín, Plazuela de Jesús Castellanos, Granada, Méndez Núñez, Plaza de Uncibay, Casapalma, Cárcer, Álamos, Carretería, Dos Aceras, Guerrero, Gaona, Plazuela Santísimo Cristo la Sangre y Parroquia de la Santa Cruz y San Felipe Neri.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "14:30h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "17:25h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "19:25h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "19:35h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "22:00h"
+            }
+          ],
+          "times": [
+            "14:30h",
+            "17:25h",
+            "19:25h",
+            "19:35h",
+            "22:00h"
+          ]
+        },
+        {
+          "name": "ANTIGUA HERMANDAD Y REAL COFRADÍA DE NAZARENOS DEL STMO,",
+          "route": "CRISTO DE LA HUMILDAD EN SU PRESENTACIÓN AL PUEBLO (ECCE HOMO), NUESTRA MADRE Y SEÑORA DE LA MERCED Y SAN JUAN EVANGELISTA. Basílica y Real Santuario de Santa María de la Victoria (Barrio de la Victoria) Itinerario| Basílica y Real Santuario de Santa María de la Victoria y de la Merced, Plaza del Santua- rio, Compás de la Victoria, Plaza de la Victoria, Altozano, Cruz Verde, Peña, Mariblanca, Álamos, Puerta de Buenaventura, Plaza del Teatro, Comedias, Santa Lucía, Plaza Jesús de la Pasión, Santa Lucía, Granada, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustín, Echegaray, Granada, Plazuela de Jesús Castellanos, Granada, Plaza de la Merced, Victoria, Plaza de la Victoria, Compás de la Victoria, Plaza del Santuario y Basílica y Real Santuario de Santa María de la Victoria y de la Merced.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "15:15h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "18:05h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "20:05h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "20:15h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "23:40h"
+            }
+          ],
+          "times": [
+            "15:15h",
+            "18:05h",
+            "20:05h",
+            "20:15h",
+            "23:40h"
+          ]
+        },
+        {
+          "name": "HERMANDAD DEL SANTÍSIMO CRISTO DE LA ESPERANZA EN SU GRAN",
+          "route": "AMOR Y MARÍA SANTÍSIMA DE LA SALUD. Parroquia de San Pablo (Barrio de la Trinidad) Itinerario| Iglesia de San Pablo, Plaza de San Pablo, Zamorano, Tiro, Trinidad, Rampa de la Aurora, Puente de la Aurora, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Especería, Cisneros, Pasillo de Santa Isabel, Puente de la Aurora, Rampa de la Aurora, Trinidad, Tiro, Zamorano, Plaza de San Pablo e Iglesia de San Pablo",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "16:20h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "18:50h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "20:50h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "21:00h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "00:00h"
+            }
+          ],
+          "times": [
+            "16:20h",
+            "18:50h",
+            "20:50h",
+            "21:00h",
+            "00:00h"
+          ]
+        },
+        {
+          "name": "VENERABLE HERMANDAD CARMELITA Y COFRADÍA DE NAZARENOS DEL",
+          "route": "SANTÍSIMO CRISTO DE LA HUMILDAD Y PACIENCIA, MARÍA SANTÍSIMA DE DOLORES Y ESPERANZA Y NUESTRA SEÑORA DE LA AURORA Parroquia de San Vicente de Paúl (Barrio de Cruz de Humilladero) Itinerario| Casa Hermandad, Plazuela Virgen de Dolores y Esperanza, Pedro de Paz, la Unión, Edison, Mendívil, Eslava, Senador Francisco Román, La Serna, Ancha del Carmen, Avenida de la Aurora, Puente de la Misericordia, Linaje, Alameda Colón, Alameda Principal, Ordóñez, Prim, Plaza Arriola, Sagasta, Moreno Carbonero, Plaza Enrique García-Herrera, Fernán González, Cisneros, Especería, Plaza de la Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de la Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B, Patio de los Naranjos, Císter, San Agustín, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Especería, Nueva, Puerta del Mar, Córdoba, Vendeja, Linaje, Puente de la Misericordia, Avenida de la Aurora, Ancha del Carmen, la Serna, Senador Francisco Román, Eslava, Medívil, Edison, la Unión, Reboul, Plazuela Virgen de Dolores y Esperanza, Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "15:35h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "19:35h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "21:35h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "21:45h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "02:15h"
+            }
+          ],
+          "times": [
+            "15:35h",
+            "19:35h",
+            "21:35h",
+            "21:45h",
+            "02:15h"
+          ]
+        },
+        {
+          "name": "PONTIFICIA, REAL MUY ILUSTRE Y VENERABLE ARCHICOFRADÍA",
+          "route": "SACRAMENTAL Y SERÁFICA DE NUESTRO PADRE JESÚS ORANDO EN EL HUERTO, NUESTRA SEÑORA DE LA CONCEPCIÓN, SAN JUAN EVANGELISTA Y NUESTRA SEÑORA DE LA OLIVA. Parroquia de Los Santos Mártires Ciriaco y Paula (Centro) Itinerario| Casa Hermandad, Plazuela Virgen de la Concepción, Padre Jorge Lamothe, Plaza de la Religiosa Filipense Dolores Márquez, Pasillo de Santo Domingo, Plaza Fray Alonso de Santo Tomás, Plaza Legión Española, San Jacinto, Puente de la Esperanza, Manuel José García Caparrós, Pasillo de Atocha, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Especería, Nueva, Plaza de Félix Sáenz, Sagasta, Plaza Arriola, Atarazanas, Prim, Puente de la Esperanza, San Jacinto, Plaza de la Legión Española, Huerta del Obispo, Cerrojo, Padre Jorge Lamothe, Plazuela Virgen de la Concepción y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:45h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "20:10h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "22:15h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "01:30h"
+            }
+          ],
+          "times": [
+            "17:45h",
+            "20:10h",
+            "22:15h",
+            "01:30h"
+          ]
+        },
+        {
+          "name": "FERVOROSA Y MUY ILUSTRE HERMANDAD DE NUESTRO PADRE JESÚS",
+          "route": "DEL PRENDIMIENTO Y MARÍA SANTÍSIMA DEL GRAN PERDÓN. Parroquia de La Divina Pastora (Barrio de Capuchinos) Itinerario| Casa Hermandad, San Millán, Plaza Maestro Artola, Miguel Bueno Lara, Alameda de Capuchinos, Plaza de Capuchinos, Capuchinos, Cruz del Molinillo, Ollerías, Carreterías, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Casapalma, Cárcer, Álamos, Carreterías, Dos Aceras, Refino, Carrión, Hermosilla, San Millán y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "16:30h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "21:00h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "01:30h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "23:00h"
+            }
+          ],
+          "times": [
+            "16:30h",
+            "21:00h",
+            "01:30h",
+            "23:00h"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "Lunes, 30 de Marzo",
+      "cofradia": [
+        {
+          "name": "REAL, MUY ILUSTRE Y VENERABLE ARCHICOFRADÍA SACRAMENTAL Y DE",
+          "route": "NAZARENOS DE NUESTRO PADRE JESÚS DE LA PASIÓN Y MARÍA SANTÍSIMA DEL AMOR DOLOROSO. Parroquia de los Santos Mártires Ciriaco y Paula (Centro) Itinerario| Iglesia de los Santos Mártires, Plaza de los Mártires, Santa Lucía, Plaza Jesús de la Pasión, Santa Lucía, Granada, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustín, Plazuela de Jesús Castellanos, Granada, Méndez Núñez, Uncibay, Casapalma, Cárcer, Álamos, Carretería, Nosquera, Comedias, Plaza de los Mártires e Iglesia de los Santos Mártires",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "16:50h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "17:35h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "19:35h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "19:45h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "23:25h"
+            }
+          ],
+          "times": [
+            "16:50h",
+            "17:35h",
+            "19:35h",
+            "19:45h",
+            "23:25h"
+          ]
+        },
+        {
+          "name": "FERVOROSA HERMANDAD DE CULTO Y PROCESIÓN DEL SANTÍSIMO",
+          "route": "CRISTO DE LA CRUCIFIXIÓN Y MARÍA SANTÍSIMA DEL MAYOR DOLOR EN SU SOLEDAD. Parroquia del Buen Pastor (Barrio de Capuchinos) Itinerario| Casa Hermandad, Diego de Siloé, Negros, Cruz Verde, Refino, Peña, Mariblanca, Álamos, Cárcer, Casapalma, Méndez Núñez, Comedias, Santa Lucía, Plaza Jesús de la Pasión, Santa Lucía, Granada, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, Plaza de la Aduana, Alcazabilla, Plaza María Guerrero, Plaza de la Merced, Álamos, Mariblan- ca, Peña, Refino, Carrión, Diego de Siloé y a su Templo.,",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "15:55h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "18:25h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "20:25h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "20:35h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "01:00h"
+            }
+          ],
+          "times": [
+            "15:55h",
+            "18:25h",
+            "20:25h",
+            "20:35h",
+            "01:00h"
+          ]
+        },
+        {
+          "name": "VENERABLE Y MUY ILUSTRE HERMANDAD Y COFRADÍA DE NAZARENOS",
+          "route": "DE NUESTRO PADRE JESÚS DE LA COLUMNA Y MARÍA SANTÍSIMA DE LA O. Parroquia de los Santos Mártires Ciriaco y Paula (Centro) Itinerario| Casa Hermandad, Frailes, Peña, Mariblanca, Carretería (Plza. San Buenaventura), Carretería, Tribuna de los Pobres, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Santa María, San Agustin, Echegaray, Granada, Méndez Núñez, Plaza de Uncibay, Casapalma, Cárcer, Madre de Dios, Plaza de la Merced, Merced, Frailes y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "16:45h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "19:00h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "21:00h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "00:30h"
+            }
+          ],
+          "times": [
+            "16:45h",
+            "19:00h",
+            "21:00h",
+            "00:30h"
+          ]
+        },
+        {
+          "name": "ANTIGUA COFRADÍA DEL SANTÍSIMO CRISTO DEL PERDÓN Y NUESTRA",
+          "route": "SEÑORA DE LOS DOLORES. Parroquia de Santo Domingo (Barrio del Perchel) Itinerario| Iglesia Santo Domingo Guzmán, Plaza de Fray Alonso de Santo Tomás, Pasillo de Santo Domingo, Plaza de la Religiosa Filipense Dolores Márquez, Cerrojo, Martinete, Zurrado res, Plaza Imagen, Polvorista, Llano de Doña Trinidad, Álvaro de Bazán, Mármoles, Puente de la Aurora, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustín, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Especería, Nueva, Plaza de Félix Sáenz, Sagasta, Plaza Arriola, Atarazanas, Prim, Puente de la Esperanza, San Jacinto, Plaza Fray Alonso de Santo Tomás e Iglesia de Santo Domingo Guzmán.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:30h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "19:50h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "21:50h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "22:00h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "00:30h"
+            }
+          ],
+          "times": [
+            "17:30h",
+            "19:50h",
+            "21:50h",
+            "22:00h",
+            "00:30h"
+          ]
+        },
+        {
+          "name": "REAL, MUY ILUSTRE Y VENERABLE COFRADÍA DE NAZARENOS DE",
+          "route": "NUESTRO PADRE JESÚS CAUTIVO, MARÍA SANTÍSIMA DE LA TRINIDAD CORONADA Y DEL GLORIOSO APOSTOL SANTIAGO. Parroquia de San Pablo (Barrio de la Trinidad) Itinerario| Casa Hermandad, Barrera de la Trinidad, Plaza de Jesús Cautivo, Trinidad, Plaza Montes, Carril, Mármoles, Puente de la Aurora, Pasillo de Santa Isabel, Cisneros, Especerías, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Santa María, San Agustín, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Especería, Cisneros, Pasillo Santa Isabel, Puente de la Aurora, Rampa de la Aurora, Trinidad, Plaza de Jesús Cautivo, Barrera de la Trinidad y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:30h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "20:30h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "22:35h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "02:30h"
+            }
+          ],
+          "times": [
+            "17:30h",
+            "20:30h",
+            "22:35h",
+            "02:30h"
+          ]
+        },
+        {
+          "name": "COFRADÍA DEL SANTÍSIMO CRISTO CORONADO DE ESPINAS Y NUESTRA",
+          "route": "SEÑORA DE GRACIA Y ESPERANZA. Iglesia del Santo Cristo (Centro) Itinerario| Casa Hermandad, Alcazabilla, Plaza de la Aduana, Císter, Santa María, Molina Lario, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Méndez Núñez, Tejón y Rodríguez, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Santa María, Císter, Plaza de la Aduana, Alcazabilla y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:30h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "21:40h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "23:40h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "01:00h"
+            }
+          ],
+          "times": [
+            "17:30h",
+            "21:40h",
+            "23:40h",
+            "01:00h"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "Martes, 31 de Marzo",
+      "cofradia": [
+        {
+          "name": "REAL, ILUSTRE Y VENERABLE HERMANDAD SACRAMENTAL DE NUESTRO",
+          "route": "PADRE JESÚS NAZARENO DE LOS PASOS EN EL MONTE CALVARIO Y MARÍA SANTÍSIMA DEL ROCÍO CORONADA. Parroquia de San Lázaro (Barrio de la Victoria) Itinerario Casa Hermandad, Párroco Ruiz Furest, Altozano, Cruz Verde, Peña, Mariblanca, Álamos, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Santa María, San Agustín, Echegaray, Granada, Méndez Núñez, Plaza de Uncibay, Casapalma, Cárcer, Álamos, Plaza de la Merced (Lateral oeste), Plaza de la Merced (Lateral norte), Victoria, Plaza de la Victoria, Cristo de la Epidemia, Puerto Parejo, Párroco Ruiz Furest y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "15:00h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "17:40h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "19:45h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "23:30h"
+            }
+          ],
+          "times": [
+            "15:00h",
+            "17:40h",
+            "19:45h",
+            "23:30h"
+          ]
+        },
+        {
+          "name": "VENERABLE HERMANDAD DE LA CARIDAD DE NUESTRO SEÑOR Y",
+          "route": "Consultar itinerario oficial",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:45h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "18:40h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "20:45h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "20:55h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "01:00h"
+            }
+          ],
+          "times": [
+            "17:45h",
+            "18:40h",
+            "20:45h",
+            "20:55h",
+            "01:00h"
+          ]
+        },
+        {
+          "name": "VENERABLE HERMANDAD DE CULTO Y PROCESIÓN DE JESÚS",
+          "route": "NAZARENO DEL PERDÓN Y MARÍA SANTÍSIMA DE NUEVA ESPERANZA, SAN JOAQUÍN Y SANTA ANA. Parroquia de San Joaquín y Santa Ana (Barrio de Nueva Málaga) Itinerario| Casa Hermandad, Camino Castillejos, Magistrado Salvador Barberá, Rosa, Carril de Gamarra, Dr., Lazárraga, José María Freuiller, Pasaje Begoña, Plaza de Basconia, Pasaje Aránzazu, General Blake, Martínez Maldonado, Mármoles, Puente de la Aurora, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Méndez Núñez, Tejón y Rodríguez, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Puente de la Aurora, Rivera del Guadalmedina, Trinidad, Barrera de la Trinidad, Plaza de Bailén, Pelayo, Martínez Maldonado, Plaza Aparejador Federico Bermú- dez (las chapas),Sondalezas, Carril de Gamarra, Rosa Magistrado, Salvador Barberá, Camino Castillejos y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "15:45h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "19:30h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "21:35h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "04:30h"
+            }
+          ],
+          "times": [
+            "15:45h",
+            "19:30h",
+            "21:35h",
+            "04:30h"
+          ]
+        },
+        {
+          "name": "ILUSTRE Y VENERABLE HERMANDAD DE LA ORDEN DE SANTO DOMINGO",
+          "route": "DE GUZMAN DE NUESTRO PADRE JESÚS DE LA HUMILLACIÓN Y PERDÓN Y MARÍA SANTÍSIMA DE LA ESTRELLA. Parroquia de Santo Domingo (Barrio del Perchel) Itinerario | Iglesia Santo Domingo Guzmán, Plaza de Fray Alonso de Santo Tomás, Plaza Legión Española, San Jacinto, Huerta del Obispo, Agustín Parejo, Llano de Doña Trinidad, Álvaro de Bazán, Mármoles, Puente de la Aurora, Pasillo de Santa Isabel, Cisneros, Espece- rías, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Especería, Nueva, Plaza de Félix Sáenz, Sagasta, Plaza Arriola, Atarazanas, Prim, Puente de la Esperan- za, Pasillo de Santo Domingo, Plaza de la Religiosa Filipense Dolores Márquez, Padre Jorge Lamothe y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:45h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "20:20h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "22:25h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "02:15h"
+            }
+          ],
+          "times": [
+            "17:45h",
+            "20:20h",
+            "22:25h",
+            "02:15h"
+          ]
+        },
+        {
+          "name": "REAL, PIADOSA Y VENERABLE HERMANDAD DE CULTO Y PROCESIÓN DE",
+          "route": "NUESTRO PADRE JESÚS DEL RESCATE Y MARÍA SANTÍSIMA DE GRACIA. Capilla de C/Agua (Barrio de la Victoria) Itinerario| Casa Hermandad, Agua, Victoria, Plaza Jesús El Rico, Plaza de María Guerrero, Plaza de la Merced, Álamos, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Casapalma, Cárcer, Álamos, Plaza de la Merced, Plaza María Guerrero, Victoria, Agua y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:45h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "21:10h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "23:15h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "02:00h"
+            }
+          ],
+          "times": [
+            "17:45h",
+            "21:10h",
+            "23:15h",
+            "02:00h"
+          ]
+        },
+        {
+          "name": "MUY ILUSTRE, VENERABLE Y FERVOROSA HERMANDAD SACRAMENTAL Y",
+          "route": "COFRADIA DE NAZARENOS DE NUESTRO PADRE JESUS DE LA SENTENCIA, MARIA SANTISIMA DEL ROSARIO EN SUS MISTERIOS DOLOROSOS Y SAN JUAN EVANGELISTA. Parroquia de Santiago Apóstol (Barrio de la Victoria) Itinerario| Casa Hermandad, Frailes, Merced, Plaza de la Merced, Álamos, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Casapalma, Cárcer, Plaza de Jerónimo Cuervo, Ramos Marín, Frailes y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "19:15h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "22:00h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "00:05h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "01:45h"
+            }
+          ],
+          "times": [
+            "19:15h",
+            "22:00h",
+            "00:05h",
+            "01:45h"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "Miércoles, 1 de Abril",
+      "cofradia": [
+        {
+          "name": "HERMANDAD SACRAMENTAL Y REALES COFRADÍAS FUSIONADAS DE JESÚS DE AZOTES Y COLUMNA, STMO, CRISTO DE LA EXALTACIÓN, STMO, CRISTO DE ÁNIMAS DE CIEGOS, MARÍA STMA, DE LÁGRIMAS Y FAVORES E",
+          "route": "Casa Hermandad, Pasillo Santa Isabel, Cisneros, Especerías, Plaza Constitución, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de la Marina, Molina Lario, Postigo de los Abades, Estación de Penitencia SICB, Patio de los Naranjos, Císter, San Agustín, Echegaray, Granada, Méndez Núñez, Plaza de Uncibay, Méndez Núñez, Comedias, Nosquera, Carretería, Pasillo Santa Isabel, Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:15h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "18:00h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "20:00h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "20:10h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "23:50h"
+            }
+          ],
+          "times": [
+            "17:15h",
+            "18:00h",
+            "20:00h",
+            "20:10h",
+            "23:50h"
+          ]
+        },
+        {
+          "name": "VENERABLE HERMANDAD DE NUESTRO PADRE JESÚS NAZARENO",
+          "route": "REDENTOR DEL MUNDO Y NUESTRA SEÑORA MEDIADORA DE LA SALVACIÓN. Parroquia de San Patricio (Barrio de Huelin. Las Delicias) Itinerario| Casa Hermandad, Cómico Riquelme, Ayala, Avenida del Ingeniero José María, Garnica, Cuarteles, Plaza de Toros Vieja, Ancha del Carmen, Cristo de la Expiración, Avenida de Andalucía, Nazareno del Paso, Hilera, Puente de la Esperanza, Prim, Atarazanas, Plaza Arriola, Sagasta, Moreno Carbonero, Plaza Enrique García-Herrera, Fernán González, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, Cañón, Cortina del Muelle, Plaza de La Marina, Vendeja, Pasaje Linaje, Puente de la Misericordia, Cuarteles, Jacinto Verdaguer, Salitre, Ayala, Cómico Riquelme y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "16:00h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "19:20h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "21:20h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "21:30h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "01:30h"
+            }
+          ],
+          "times": [
+            "16:00h",
+            "19:20h",
+            "21:20h",
+            "21:30h",
+            "01:30h"
+          ]
+        },
+        {
+          "name": "HERMANDAD SALESIANA Y COFRADÍA DE NAZARENOS DEL SANTO",
+          "route": "CRISTO DE LAS PENAS, MARÍA SANTÍSIMA DEL AUXILIO, SAN JUAN EVANGELISTA Y SAN JUAN BOSCO. Santuario de María Auxiliadora (Barrio de Capuchinos) Itinerario| Santuario María Auxiliadora (salida nazarenos), Casa Hermandad (salida tronos), Eduardo Domínguez Ávila, Plaza de Capuchinos, Capuchinos, Cruz del Molinillo, Ollerías, Carretería, Tribuna de los Pobres, Pasillo Santa Isabel, Cisneros, Especerías, Plaza de la Constitución, Tribuna Principal, Larios, Martínez, Atarazanas, Torregorda, Alameda, Plaza la Marina, Molina Lario, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, San Agustín, Echegaray, Granada, Plaza Uncibay, Casapalma, Álamos, Dos Aceras, Plaza Montaño, Alcubilla, Plaza de Capuchinos, Eduardo Domínguez Ávila, Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:15h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "19:54h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "21:54h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "22:04h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "00:45h"
+            }
+          ],
+          "times": [
+            "17:15h",
+            "19:54h",
+            "21:54h",
+            "22:04h",
+            "00:45h"
+          ]
+        },
+        {
+          "name": "PONTIFICIA Y REAL, MUY ILUSTRE Y VENERABLE ARCHICOFRADÍA DEL",
+          "route": "SANTÍSIMO CRISTO DE LA SANGRE, MARÍA SANTÍSIMA DE CONSOLACIÓN Y LÁGRIMAS Y DEL SANTO SUDARIO. Parroquia de San Felipe Neri (Barrio de Capuchinos – Molinillo) Itinerario| Plazuela Cristo de la Sangre, Guerrero, Dos Aceras, Carretería, Álamos, Puerta de Buenaventura, Plaza del Teatro, Tejón y Rodríguez, Carretería, Tribuna de los Pobres, Pasillo Santa Isabel, Cisneros, Especerías, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de la Marina, Molina Larios, Torre Sur, Plaza del Obispo, Molina Larios, Santa María, San Agustín, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza Uncibay, Casapalma, Cárcer, Madre de Dios, Plaza Montaño, Dos Aceras y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "18:00h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "20:19h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "22:19h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "00:10h"
+            }
+          ],
+          "times": [
+            "18:00h",
+            "20:19h",
+            "22:19h",
+            "00:10h"
+          ]
+        },
+        {
+          "name": "REAL, EXCELENTÍSIMA, MUY ILUSTRE Y VENERABLE COFRADÍA DE CULTO",
+          "route": "Y PROCESIÓN, DE NUESTRO PADRE JESÚS NAZARENO bajo la advocación de “EL RICO” Y MARÍA SANTÍSIMA DEL AMOR. Parroquia de Santiago Apóstol (Centro) Itinerario|, Parroquia Santiago (salida de nazarenos), Granada, Plaza de la Merced, El Chiclanero, Pasaje de Campos, Casa Hermandad (salida de los Tronos), Victoria, Plaza Jesús El Rico, Alcazabilla, Cister, Santa María, Molina Lario, Plaza del Obispo (Liberación), Molina Lario, Plaza del Carbón, Plaza del Siglo, Granada, Plaza de la Constitución, Larios, Martínez, Atarazanas, Torregorda, Alameda principal, Plaza de la Marina, Molina Lario, Santa María, San Agustín, Duque de la Victoria, Plaza del Siglo, Calle Calderería, Plaza de Uncibay, Casapalma, Cárcer, Álamos, Plaza de la Merced, Plaza Jesús El Rico, Victoria, Victoria y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:55h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "21:04h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "23:04h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "01:05h"
+            }
+          ],
+          "times": [
+            "17:55h",
+            "21:04h",
+            "23:04h",
+            "01:05h"
+          ]
+        },
+        {
+          "name": "REAL, MUY ILUSTRE, VENERABLE Y ANTIGUA HERMANDAD Y COFRADÍA",
+          "route": "DE NAZARENOS DE NUESTRO PADRE DE LA PUENTE DEL CEDRÓN Y MARÍA SANTÍSIMA DE LA PALOMA. Capilla de María Santísima de la Paloma (Centro) Itinerario| Capilla de María Santísima. de la Paloma, Plaza de San Francisco, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Méndez Núñez, Tejón y Rodríguez, Carretería, Plaza de San Francisco y Capilla de María, Santísima de la Paloma.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "20:15h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "22:07h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "00:12h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "01:45h"
+            }
+          ],
+          "times": [
+            "20:15h",
+            "22:07h",
+            "00:12h",
+            "01:45h"
+          ]
+        },
+        {
+          "name": "PONTIFICIA, REAL, ILUSTRE Y VENERABLE ARCHICOFRADÍA",
+          "route": "SACRAMENTAL DE CULTO Y PROCESIÓN DEL SANTÍSIMO CRISTO DE LA EXPIRACIÓN Y MARÍA SANTÍSIMA DE LOS DOLORES CORONADA. Parroquia del Apóstol San Pedro (Barrio del Perchel) Itinerario| Parroquia del Apóstol San Pedro, Plaza de Enrique Navarro, Cristo de la Expiración, Avenida de Andalucía, Puente de Tetuán, Alameda Principal, Ordóñez, Atarazanas, Plaza Arriola, Sagasta, Moreno Carbonero, Plaza Enrique García-Herrera, Fernán González, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de la Marina, Molina Lario, Torre Sur, Strachan, Marqués de Larios, Liborio García, Mesón de Vélez, Doctor Felipe Sánchez de la Cuesta y Alarcón, Antonio Baena Gómez, Martínez, Puerta del Mar, Córdoba, Vendeja, Linaje, Puente de la Misericordia, Avenida de la Aurora, Cristo de la Expiración, Plaza de Enrique Navarro y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "21:15h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "23:10h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "01:15h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "03:45h"
+            }
+          ],
+          "times": [
+            "21:15h",
+            "23:10h",
+            "01:15h",
+            "03:45h"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "Jueves, 2 de Abril",
+      "cofradia": [
+        {
+          "name": "REAL Y MUY ILUSTRE HERMANDAD DE LA SAGRADA CENA",
+          "route": "SACRAMENTAL DE NUESTRO SEÑOR JESUCRISTO Y MARÍA SANTÍSIMA DE LA PAZ. Iglesia Parroquial de San Carlos y Santo Domingo de Guzmán Itinerario| Casa Hermandad, Puerta Nueva, Compañía, Fajardo, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Casapalma, Cárcer, Álamos, Carretería, Tribuna de los Pobres, Puerta Nueva y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:00h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "17:40h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "19:40h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "22:55h"
+            }
+          ],
+          "times": [
+            "17:00h",
+            "17:40h",
+            "19:40h",
+            "22:55h"
+          ]
+        },
+        {
+          "name": "MUY ILUSTRE, ANTIGUA Y VENERABLE HERMANDAD SACRAMENTAL DE",
+          "route": "NUESTRO PADRE JESÚS NAZARENO DE VIÑEROS, NUESTRA SEÑORA DEL TRASPASO Y SOLEDAD DE VIÑEROS Y SAN LORENZO MÁRTIR. Iglesia de la Aurora y Divina Providencia Itinerario | Iglesia de la Aurora y Divina Providencia, Andrés Pérez, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de la Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustín, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Granada, Santa Lucía, Plaza de Jesús de la Pasión, Santa Lucía, Comedias, Nosquera, Carretería, Biedmas, Plaza de los Viñeros y Casa Hermandad",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:15h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "18:35h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "20:35h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "20:45h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "22:50h"
+            }
+          ],
+          "times": [
+            "17:15h",
+            "18:35h",
+            "20:35h",
+            "20:45h",
+            "22:50h"
+          ]
+        },
+        {
+          "name": "SERÁFICA HERMANDAD DE LA SANTA CRUZ, SANTÍSIMO CRISTO DE LA",
+          "route": "VICTORIA Y NUESTRA SEÑORA DE LOS DOLORES EN SU AMPARO Y MISERICORDIA. Parroquia de San Felipe Neri (Barrio de Capuchinos – Molinillo) Itinerario | Parroquia de la Santa Cruz y San Felipe Neri, Plazuela Cristo de la Sangre, Gaona, Guerrero, Dos aceras, Carretería, Álamos, Puerta de Buenaventura, Plaza del Teatro, Comedias, Santa Lucía, Plaza de Jesús de la Pasión, Santa Lucía, Granada, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustín, Plazuela de Jesús Castellanos, Granada, Plaza de la Merced, Madre de Dios, Montaño, Plaza de Montaño, Guerrero, Gaona, Plazuela Santísimo Cristo de la Sangre y Parroquia de la Santa Cruz y San Felipe Neri. ARCHICOFRADIA DE LA SANTA VERA CRUZ (RR.CC. Fusionadas). 19:00h 19:55h 21:55h 22:05h 01:15h Parroquia de San Juan Bautista (Centro) Itinerario | Iglesia de San Juan, Calderón de la Barca, Fernán González, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia SICB, Patio de los Naranjos, Císter, San Agustín, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Granada, Santa Lucía, Plaza de Jesús de la Pasión, Santa Lucía, Comedias, Nosquera, Muro de las Catalinas, Arco de la Cabeza, Plazuela Virgen de las Penas, Pozos Dulces, Compañía, Fajardo, Fernán González, Calderón de la Barca e Iglesia de San Juan. PONTIFICIA Y REAL CONGREGACIÓN DEL SANTÍSIMO CRISTO DE LA 18:55h 20:20h 22:25h 02:10h BUENA MUERTE Y ÁNIMAS, NUESTRA SEÑORA DE LA SOLEDAD (Mena). Parroquia de Santo Domingo (Barrio del Perchel) Itinerario | Casa Hermandad, Plaza Fray Alonso de Santo Tomás, Plaza Legión Española, San Jacinto, Puente de la Esperanza, Prim, Atarazanas, Plaza Arriola, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, , Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Méndez Núñez, Tejón y Rodríguez, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Pasillo Atocha, Manuel José García Caparros, Puente de la Esperanza, Hilera, Glorieta de Lola Carrera, Cerezuela, Plaza Legión Española, Plaza Fray Alonso de Santo Tomás y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "17:35h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "19:25h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "21:25h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "21:35h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "23:45h"
+            }
+          ],
+          "times": [
+            "17:35h",
+            "19:25h",
+            "21:25h",
+            "21:35h",
+            "23:45h"
+          ]
+        },
+        {
+          "name": "REAL Y EXCELENTÍSIMA HERMANDAD DE NUESTRO PADRE JESÚS DEL",
+          "route": "SANTO SUPLICIO, SANTÍSIMO CRISTO DE LOS MILAGROS Y MARÍA SANTÍSIMA DE LA AMARGURA CORONADA (ZAMARRILLA). Ermita de Zamarrilla (Barrio de la Trinidad) Itinerario | Ermita de Zamarrilla (Casa Hermandad), Martínez Maldonado, Mármoles, Puente de la Aurora, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Méndez Núñez, Tejón y Rodríguez, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Puente de la Aurora, Mármoles, Martínez Maldonado y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "19:30h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "21:35h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "23:40h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "04:15h"
+            }
+          ],
+          "times": [
+            "19:30h",
+            "21:35h",
+            "23:40h",
+            "04:15h"
+          ]
+        },
+        {
+          "name": "REAL ILUSTRE Y VENERABLE HERMANDAD DE NUESTRO PADRE JESÚS",
+          "route": "DE LA MISERICORDIA, SANTÍSIMO CRISTO DE ÁNIMAS Y NUESTRA SEÑORA DEL GRAN PODER Y SAN JUAN DE DIOS. Parroquia de Nuestra señora del Carmen (Barrio del Perchel) Itinerario| Casa Hermandad, La Serna, Ancha del Carmen, Avenida de la Aurora, Puente de la Misericordia, Pasaje Linaje, Alameda de Colón, Alameda Principal, Ordoñez, Atarazanas, Plaza Arriola, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza La Marina, Molina Lario, Torre Sur, Strachan, Marqués de Larios, Liborio García, Mesón de Vélez, Doctor Felipe Sánchez de la Cuesta y Alarcón, Antonio Baena Gómez, Martínez, Puerta del Mar, Córdoba, Vendeja, Pasaje Linaje, Puente de la Misericordia, Avenida de la Aurora, Ancha del Carmen, La Serna y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "19:50h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "22:25h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "00:35h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "04:00h"
+            }
+          ],
+          "times": [
+            "19:50h",
+            "22:25h",
+            "00:35h",
+            "04:00h"
+          ]
+        },
+        {
+          "name": "PONTIFICIA Y REAL ARCHICOFRADÍA DEL DULCE NOMBRE DE JESÚS",
+          "route": "NAZARENO DEL PASO Y MARÍA SANTÍSIMA DE LA ESPERANZA. Basílica Menor del Paso y la Esperanza (Barrio del Perchel) Itinerario| Itinerario Basílica del Paso y la Esperanza, Glorieta Lola Carrera, calle Hilera, Puente de la Esperanza, Manuel José García Caparrós, Pasillo de Santa Isabel, Cisneros, Especerías, Plaza de la Constitución, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de la Marina, Molina Lario, Torre sur, Strachan, Torre de Sandoval, Bolsa, Marqués de Larios, Marín García, Dr. Don Felipe Sánchez de la Cuesta y Alarcón, Antonio Baena Gómez, Martínez, Puerta del Mar, Plaza de Félix Saénz, Sagasta, Plaza de Arriola, Atarazanas, Prim, Puente de la Esperanza, Hilera, Glorieta de Lola Carrera y Basílica del Paso y la Esperanza.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "21:45h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "23:10h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "01:25h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "03:45h"
+            }
+          ],
+          "times": [
+            "21:45h",
+            "23:10h",
+            "01:25h",
+            "03:45h"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "Viernes, 3 de Abril",
+      "cofradia": [
+        {
+          "name": "MUY ANTIGUA Y VENERABLE HERMANDAD DE VÍA CRUCIS DEL SANTO",
+          "route": "CRISTO DEL CALVARIO Y SEÑOR SAN FRANCISCO DE PAULA Y COFRADIA DE NAZARENOS DEL SANTÍSIMO CRISTO YACENTE DE LA PAZ Y LA UNIDAD EN EL MISTERIO DE SU SAGRADA MORTAJA, NUESTRA SEÑORA DE FE Y CONSUELO, SANTA MARÍA DEL MONTE CALVARIO Y SAN MANUEL GONZÁLEZ. Capilla del Monte Calvario (Barrio de la Victoria) Itinerario| (Salida 15:00) Vía Dolorosa del Calvario, Glorieta Padre Manuel Gámez, Amargura, Alfonso XII, Plaza del Santuario, Basílica y Santuario de Santa María de la Victoria (Salida 16:00), Plaza del Santuario, Compás de la Victoria, Plaza de la Victoria, Victoria, Plaza de María, Guerrero, Granada, Plazuela de Jesús Castellanos, Granada, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustín, Plazuela de Jesús Castellanos, Granada, Méndez Núñez, Plaza de Uncibay, Casapalma, Cárcer, Madre de Dios Mariblanca, Peña, Cruz Verde, Altozano, Párroco Ruiz Furest, Puerto Parejo, Manrique, Tejeros, Mitjana, Rampa del Santuario y Basílica y Santuario de Santa María de la Victoria.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "16:00h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "18:40h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "20:45h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "20:50h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "00:00h"
+            }
+          ],
+          "times": [
+            "16:00h",
+            "18:40h",
+            "20:45h",
+            "20:50h",
+            "00:00h"
+          ]
+        },
+        {
+          "name": "FERVOROSA HERMANDAD SACRAMENTAL Y REAL COFRADÍA DE",
+          "route": "NAZARENOS DEL SAGRADO DESCENDIMIENTO DE NUESTRO SEÑOR JESUCRISTO, NUESTRA SEÑORA DEL SANTO SUDARIO Y MARÍA SANTÍSIMA DE LAS ANGUSTIAS. Capilla del Sagrado Descendimiento (Barrio de la Malagueta) Itinerario | asa Hermandad, Manuel Martín Estévez, Maestranza, Cervantes, Paseo de Reding, Avenida Cervantes, Francisco Bejarano Robles, Guillén Sotelo, Travesía Pintor Nogales, Plaza de la Aduana, Císter, San Agustin, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Cister, Plaza de la Aduana, Travesía Pintor Nogales, Guillén Sotelo, Paseo de Reding, Plaza del General Torrijos, Maestranza, Manuel Martín Estévez y Casa Hermandad",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "16:30h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "19:20h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "21:25h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "21:35h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "00:15h"
+            }
+          ],
+          "times": [
+            "16:30h",
+            "19:20h",
+            "21:25h",
+            "21:35h",
+            "00:15h"
+          ]
+        },
+        {
+          "name": "REAL COFRADÍA DEL SANTÍSIMO CRISTO DEL AMOR Y NUESTRA SEÑORA",
+          "route": "DE LA CARIDAD. Basílica y Real Santuario de Santa María de la Victoria (Barrio de la Victoria) Itinerario| Basílica y Santuario de Santa María de la Victoria, Plazuela Cristo del Amor, Conde de Tendilla, María, Ladrón de Guevara, Fernando el Católico, San Patricio, Compás de la Victoria, Plaza de la Victoria, Victoria, Plaza Jesús El Rico, Alcazabilla, Plaza de la Aduana, Císter, San Agustín, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Méndez Núñez, Plaza del Teatro, Puerta de Buenaventura, Mariblanca, Peña, Frailes, Cruz Verde, Altozano, Párroco Ruiz Furest, Puerto Parejo, Manrique, Fernando el Católico y Casa Hermandad.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "16:50h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "20:00h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "22:05h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "02:00h"
+            }
+          ],
+          "times": [
+            "16:50h",
+            "20:00h",
+            "22:05h",
+            "02:00h"
+          ]
+        },
+        {
+          "name": "MUY ANTIGUA, VENERABLE Y PONTIFICIA ARCHICOFRADÍA",
+          "route": "SACRAMENTAL DE NAZARENOS DEL SANTÍSIMO CRISTO DE LA REDENCIÓN Y NUESTRA SEÑORA DE LOS DOLORES. Parroquia de San Juan Bautista (Centro) Itinerario| Iglesia de San Juan, San Juan, Plaza de Félix Sáenz, Sebastián Souvirón, Plaza Arriola, Sagasta, Plaza de Félix Sáenz, Nueva, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Postigo de los Abades, Estación de Penitencia en la S.I.C.B., Patio de los Naranjos, Císter, San Agustín, Duque de la Victoria, Plaza del Siglo, Plaza del Carbón, Granada, Plaza de la Constitución, Especería, Cisneros, Fernán González, Calderón de la Barca e Iglesia de San Juan.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "19:05h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "20:50h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "22:55h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "23:05h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "00:35h"
+            }
+          ],
+          "times": [
+            "19:05h",
+            "20:50h",
+            "22:55h",
+            "23:05h",
+            "00:35h"
+          ]
+        },
+        {
+          "name": "REAL, ILUSTRE Y VENERABLE HERMANDAD DEL SANTO TRASLADO Y",
+          "route": "NUESTRA SEÑORA DE LA SOLEDAD. Parroquia de San Pablo Apóstol (Barrio de la Trinidad) Itinerario| Casa Hermandad, Trinidad, Rampa de la Aurora, Puente de la Aurora, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Granada, Plaza la Constitución, Especería, Cisneros, Pasillo de Santa Isabel, Puente de la Aurora, Rampa de la Aurora, Trinidad y Casa Hermandad",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "19:30h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "21:30h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "23:35h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "02:45h"
+            }
+          ],
+          "times": [
+            "19:30h",
+            "21:30h",
+            "23:35h",
+            "02:45h"
+          ]
+        },
+        {
+          "name": "REAL HERMANDAD DE NUESTRA SEÑORA DE LA PIEDAD.",
+          "route": "Capilla de la Cruz del Molinillo (Barrio de Capuchinos/Molinillo) Itinerario| Casa Hermandad, Alderete, Calle San Bartolomé, Cruz del Molinillo, Ollerías, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Méndez Núñez, Ollerías, Cruz del Molinillo, Alderete y Casa Hermandad",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "19:30h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "22:15h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "00:20h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "02:00h"
+            }
+          ],
+          "times": [
+            "19:30h",
+            "22:15h",
+            "00:20h",
+            "02:00h"
+          ]
+        },
+        {
+          "name": "REAL HERMANDAD DE NUESTRO PADRE JESÚS DEL SANTO SEPULCRO Y",
+          "route": "NUESTRA SEÑORA DE LA SOLEDAD. Abadía del Císter (Centro) Itinerario| Casa Hermandad, Alcazabilla, Plaza de la Aduana, Císter, Santa María, Molina Lario, Plaza del Siglo, Plaza del Carbón, Calderería, Plaza de Uncibay, Méndez Núñez, Tejón y Rodríguez, Carretería, Tribuna de los Pobres, Pasillo de Santa Isabel, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Plaza del Obispo, Molina Lario, Plaza del Siglo, Duque de la Victoria, San Agustín, Císter, Plaza de la Aduana, Alcazabilla y Casa Hermandad. VENERABLE ORDEN SEGLAR DE SIERVOS DE MARÍA SANTÍSIMA DE LOS 22:15h 23:40h 02:00h 03:30h DOLORES (Servitas). Parroquia de San Felipe Neri (Barrio de Capuchinos / Molinillo) Itinerario| Parroquia de la Santa Cruz y San Felipe Neri, Plazuela Santísimo Cristo de la Sangre, Gaona, Guerrero, Dos Aceras, Carretería, Álamos, Puerta de Buenaventura, Plaza del Teatro, Comedias, Nosquera, Muro de San Julián, Muro de las Catalinas, Arco de la Cabeza, Plazuela Virgen de las Penas, Pozos Dulces, Compañía, Fajardo, Cisneros, Especería, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de La Marina, Molina Lario, Torre Sur, Strachan, Torre de Sandoval, Bolsa, Marqués de Larios, Liborio García, Nueva, Especería, Salvago, Compañía, Pozos Dulces, Plazuela Virgen de las Penas, Arco de la Cabeza, Muro de las Catalinas, Muro de San Julián, Nosquera, Carretería, Dos Aceras, Guerrero, Gaona, Plazuela Santísimo Cristo de la Sangre y Parroquia de la Santa Cruz y San Felipe Neri.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "19:20h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "22:40h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "00:45h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "02:15h"
+            },
+            {
+              "label": "ENCIERRO",
+              "time": "22:15h"
+            }
+          ],
+          "times": [
+            "19:20h",
+            "22:40h",
+            "00:45h",
+            "02:15h",
+            "22:15h"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "Domingo, 5 de Abril",
+      "cofradia": [
+        {
+          "name": "COFRADÍAS Y HERMANDADES SALIDA TRIBUNA TORRE SUR CATEDRAL ENCIERRO",
+          "route": "SANTÍSIMO CRISTO RESUCITADO Y MARÍA STMA REINA DE LOS CIELOS. 10:00h 11:05h 13:00h 15:15h Parroquia de San Julián Itinerario| Parroquia de San Julián, Nosquera, Santa Lucía, Granada, Plaza de la Constitución, Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de la Marina, Molina Lario, Plaza del Obispo, Molina Lario, Santa María, San Agustín, Echegaray, Granada, Méndez Núñez, Comedias, Nosquera y Parroquia de San Julián. Estos horarios e itinerarios pueden ser sensibles de modificación por motivos ajenos a la Agrupación de Cofradías de Semana Santa de Málaga.",
+          "hours": [
+            {
+              "label": "SALIDA",
+              "time": "10:00h"
+            },
+            {
+              "label": "TRIBUNA",
+              "time": "11:05h"
+            },
+            {
+              "label": "TORRE SUR",
+              "time": "13:00h"
+            },
+            {
+              "label": "CATEDRAL",
+              "time": "15:15h"
+            }
+          ],
+          "times": [
+            "10:00h",
+            "11:05h",
+            "13:00h",
+            "15:15h"
+          ]
+        }
+      ]
+    }
+  ]
+}
